@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:17:53.896Z",
+  "lastUpdated": "2026-11-29T22:21:59.469Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -443,23 +443,23 @@
       "topics": [],
       "isArchived": false,
       "isFork": false,
-      "repoSize": 3278,
+      "repoSize": 3325,
       "stars": 1,
       "forks": 1,
       "watchers": 1,
       "openIssuesCount": 0,
       "repoCreatedAt": "2026-05-25T02:40:02Z",
       "repoUpdatedAt": "2026-11-11T00:35:07Z",
-      "lastPushedAt": "2026-11-28T11:24:18Z",
-      "recentCommits30d": 50,
+      "lastPushedAt": "2026-11-29T00:45:52Z",
+      "recentCommits30d": 52,
       "totalContributors": 1,
-      "activityScore": 0.7509999999999999,
+      "activityScore": 0.7609999999999999,
       "pluginCount": 54,
       "translationCount": 54,
       "languages": [
         "zh-tw"
       ],
-      "lastManifestUpdate": "2026-11-28T11:24:18.251Z"
+      "lastManifestUpdate": "2026-11-29T00:45:53.592Z"
     },
     "Siyin22/obsidian-i18n-resources": {
       "authorName": "Siyin22",
@@ -1059,8 +1059,8 @@
         "languages": [
           "zh-tw"
         ],
-        "activityScore": 0.7509999999999999,
-        "lastActiveAt": "2026-11-28T11:24:18Z"
+        "activityScore": 0.7609999999999999,
+        "lastActiveAt": "2026-11-29T00:45:52Z"
       },
       {
         "name": "Fendi168",
