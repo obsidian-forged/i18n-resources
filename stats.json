@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:18:04.994Z",
+  "lastUpdated": "2026-12-02T13:23:21.220Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -1012,9 +1012,9 @@
       "repoCreatedAt": "2026-03-24T11:56:40Z",
       "repoUpdatedAt": "2026-11-02T12:04:37Z",
       "lastPushedAt": "2026-11-02T12:04:34Z",
-      "recentCommits30d": 2,
+      "recentCommits30d": 0,
       "totalContributors": 1,
-      "activityScore": 0.32,
+      "activityScore": 0.21,
       "pluginCount": 8,
       "translationCount": 8,
       "languages": [
@@ -1039,14 +1039,14 @@
     "topReposByActivity": [
       "Chico890921/obsidian-translations",
       "Fendi168/obsidian-i18n-resources",
-      "Frecely/obsidian-i18n-resources",
       "yyyr-otz/obsidian-translations",
       "ZergoWL/obsidian-i18n-resources",
       "kasori4869/obsidian-i18n-resources",
       "yunrr/obsidian-translations",
       "yubolun/obsidian-i18n-resources",
       "win2ter/obsidian-translations",
-      "voxrs/obsidian-translations"
+      "voxrs/obsidian-translations",
+      "Anonym0usPlayer/obsidian-i18n-resources"
     ],
     "topAuthors": [
       {
@@ -1074,19 +1074,6 @@
         ],
         "activityScore": 0.45,
         "lastActiveAt": "2026-11-05T13:27:04Z"
-      },
-      {
-        "name": "Frecely",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/132866779?v=4",
-        "htmlUrl": "https://github.com/Frecely",
-        "totalPlugins": 8,
-        "totalStars": 0,
-        "repoCount": 1,
-        "languages": [
-          "zh-cn"
-        ],
-        "activityScore": 0.32,
-        "lastActiveAt": "2026-11-02T12:04:34Z"
       },
       {
         "name": "yyyr-otz",
@@ -1178,6 +1165,19 @@
         ],
         "activityScore": 0.25,
         "lastActiveAt": "2026-07-03T11:22:59Z"
+      },
+      {
+        "name": "xiaosong8584",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50919680?v=4",
+        "htmlUrl": "https://github.com/xiaosong8584",
+        "totalPlugins": 41,
+        "totalStars": 0,
+        "repoCount": 1,
+        "languages": [
+          "zh-cn"
+        ],
+        "activityScore": 0.25,
+        "lastActiveAt": "2026-05-16T17:07:33Z"
       }
     ]
   },
