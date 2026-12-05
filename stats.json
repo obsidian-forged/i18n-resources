@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:54:13.651Z",
+  "lastUpdated": "2026-12-05T22:32:00.348Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -979,9 +979,9 @@
       "repoCreatedAt": "2026-10-31T02:16:54Z",
       "repoUpdatedAt": "2026-11-05T13:27:07Z",
       "lastPushedAt": "2026-11-05T13:27:04Z",
-      "recentCommits30d": 8,
+      "recentCommits30d": 0,
       "totalContributors": 1,
-      "activityScore": 0.44,
+      "activityScore": 0.3,
       "pluginCount": 26,
       "translationCount": 28,
       "languages": [
@@ -1038,9 +1038,9 @@
     ],
     "topReposByActivity": [
       "Chico890921/obsidian-translations",
-      "Fendi168/obsidian-i18n-resources",
       "yyyr-otz/obsidian-translations",
       "ZergoWL/obsidian-i18n-resources",
+      "Fendi168/obsidian-i18n-resources",
       "yunrr/obsidian-translations",
       "yubolun/obsidian-i18n-resources",
       "win2ter/obsidian-translations",
@@ -1061,19 +1061,6 @@
         ],
         "activityScore": 0.7809999999999999,
         "lastActiveAt": "2026-12-02T16:48:53Z"
-      },
-      {
-        "name": "Fendi168",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/150208846?v=4",
-        "htmlUrl": "https://github.com/Fendi168",
-        "totalPlugins": 26,
-        "totalStars": 0,
-        "repoCount": 1,
-        "languages": [
-          "zh-cn"
-        ],
-        "activityScore": 0.44,
-        "lastActiveAt": "2026-11-05T13:27:04Z"
       },
       {
         "name": "yyyr-otz",
@@ -1100,6 +1087,19 @@
         ],
         "activityScore": 0.3,
         "lastActiveAt": "2026-09-20T13:33:53Z"
+      },
+      {
+        "name": "Fendi168",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/150208846?v=4",
+        "htmlUrl": "https://github.com/Fendi168",
+        "totalPlugins": 26,
+        "totalStars": 0,
+        "repoCount": 1,
+        "languages": [
+          "zh-cn"
+        ],
+        "activityScore": 0.3,
+        "lastActiveAt": "2026-11-05T13:27:04Z"
       },
       {
         "name": "yunrr",
