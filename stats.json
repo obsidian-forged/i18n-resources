@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T04:43:30.906Z",
+  "lastUpdated": "2026-12-09T01:30:55.199Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -1183,9 +1183,9 @@
   },
   "summary": {
     "totalRepos": 31,
-    "totalPlugins": 54,
+    "totalPlugins": 0,
     "totalTranslations": 9954,
-    "totalContributors": 1,
+    "totalContributors": 0,
     "totalStars": 20,
     "languageDistribution": {
       "zh-cn": 9899,
