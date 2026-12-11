@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T06:00:08.748Z",
+  "lastUpdated": "2026-12-11T07:51:37.914Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -214,23 +214,23 @@
       "topics": [],
       "isArchived": false,
       "isFork": false,
-      "repoSize": 131,
+      "repoSize": 143,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
       "openIssuesCount": 0,
       "repoCreatedAt": "2026-04-06T15:23:33Z",
       "repoUpdatedAt": "2026-04-09T06:52:34Z",
-      "lastPushedAt": "2026-04-09T06:52:32Z",
-      "recentCommits30d": 0,
+      "lastPushedAt": "2026-12-10T11:10:13Z",
+      "recentCommits30d": 2,
       "totalContributors": 1,
-      "activityScore": 0.25,
+      "activityScore": 0.51,
       "pluginCount": 19,
-      "translationCount": 19,
+      "translationCount": 20,
       "languages": [
         "zh-cn"
       ],
-      "lastManifestUpdate": "2026-04-09T06:52:31.166Z"
+      "lastManifestUpdate": "2026-12-10T11:10:10.978Z"
     },
     "yubolun/obsidian-i18n-resources": {
       "authorName": "yubolun",
@@ -443,23 +443,23 @@
       "topics": [],
       "isArchived": false,
       "isFork": false,
-      "repoSize": 3636,
+      "repoSize": 3759,
       "stars": 1,
       "forks": 1,
       "watchers": 1,
       "openIssuesCount": 0,
       "repoCreatedAt": "2026-05-25T02:40:02Z",
       "repoUpdatedAt": "2026-11-11T00:35:07Z",
-      "lastPushedAt": "2026-12-07T16:34:17Z",
-      "recentCommits30d": 56,
+      "lastPushedAt": "2026-12-10T21:01:11Z",
+      "recentCommits30d": 58,
       "totalContributors": 1,
-      "activityScore": 0.7809999999999999,
+      "activityScore": 0.7909999999999999,
       "pluginCount": 54,
       "translationCount": 55,
       "languages": [
         "zh-tw"
       ],
-      "lastManifestUpdate": "2026-12-07T16:34:27.412Z"
+      "lastManifestUpdate": "2026-12-10T21:01:11.907Z"
     },
     "Siyin22/obsidian-i18n-resources": {
       "authorName": "Siyin22",
@@ -1038,6 +1038,7 @@
     ],
     "topReposByActivity": [
       "Chico890921/obsidian-translations",
+      "daoziy/obsidian-i18n-daoziz",
       "yyyr-otz/obsidian-translations",
       "ZergoWL/obsidian-i18n-resources",
       "Fendi168/obsidian-i18n-resources",
@@ -1045,8 +1046,7 @@
       "yubolun/obsidian-i18n-resources",
       "win2ter/obsidian-translations",
       "voxrs/obsidian-translations",
-      "Anonym0usPlayer/obsidian-i18n-resources",
-      "Ayanami-Shinji/obsidian-i18n-resources"
+      "Anonym0usPlayer/obsidian-i18n-resources"
     ],
     "topAuthors": [
       {
@@ -1059,8 +1059,21 @@
         "languages": [
           "zh-tw"
         ],
-        "activityScore": 0.7809999999999999,
-        "lastActiveAt": "2026-12-07T16:34:17Z"
+        "activityScore": 0.7909999999999999,
+        "lastActiveAt": "2026-12-10T21:01:11Z"
+      },
+      {
+        "name": "daoziy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/220045369?v=4",
+        "htmlUrl": "https://github.com/daoziy",
+        "totalPlugins": 19,
+        "totalStars": 0,
+        "repoCount": 1,
+        "languages": [
+          "zh-cn"
+        ],
+        "activityScore": 0.51,
+        "lastActiveAt": "2026-12-10T11:10:13Z"
       },
       {
         "name": "yyyr-otz",
@@ -1165,30 +1178,17 @@
         ],
         "activityScore": 0.25,
         "lastActiveAt": "2026-05-16T17:07:33Z"
-      },
-      {
-        "name": "Ayanami-Shinji",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/78525325?v=4",
-        "htmlUrl": "https://github.com/Ayanami-Shinji",
-        "totalPlugins": 37,
-        "totalStars": 0,
-        "repoCount": 1,
-        "languages": [
-          "zh-cn"
-        ],
-        "activityScore": 0.25,
-        "lastActiveAt": "2026-03-20T13:53:54Z"
       }
     ]
   },
   "summary": {
     "totalRepos": 31,
-    "totalPlugins": 0,
-    "totalTranslations": 9954,
-    "totalContributors": 0,
+    "totalPlugins": 68,
+    "totalTranslations": 9955,
+    "totalContributors": 2,
     "totalStars": 20,
     "languageDistribution": {
-      "zh-cn": 9899,
+      "zh-cn": 9900,
       "zh-tw": 55
     }
   }
