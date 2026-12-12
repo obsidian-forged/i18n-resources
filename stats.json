@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T07:51:37.914Z",
+  "lastUpdated": "2026-12-12T07:56:52.614Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -403,11 +403,16 @@
       "authorHtmlUrl": "https://github.com/lizhengyi3003",
       "repoName": "obsidian-i18n-resources",
       "repoFullName": "lizhengyi3003/obsidian-i18n-resources",
-      "description": "My Obsidian plugin translations (created by obsidian-i18n)",
+      "description": "Obsidian 插件与主题中文翻译资源，由 obsidian-i18n 管理。",
       "htmlUrl": "https://github.com/lizhengyi3003/obsidian-i18n-resources",
       "defaultBranch": "main",
       "license": null,
-      "topics": [],
+      "topics": [
+        "chinese",
+        "i18n",
+        "obsidian",
+        "translation"
+      ],
       "isArchived": false,
       "isFork": false,
       "repoSize": 374,
@@ -416,7 +421,7 @@
       "watchers": 0,
       "openIssuesCount": 0,
       "repoCreatedAt": "2026-05-23T05:33:29Z",
-      "repoUpdatedAt": "2026-05-23T06:04:09Z",
+      "repoUpdatedAt": "2026-12-11T19:01:46Z",
       "lastPushedAt": "2026-05-23T06:04:07Z",
       "recentCommits30d": 0,
       "totalContributors": 1,
@@ -1183,9 +1188,9 @@
   },
   "summary": {
     "totalRepos": 31,
-    "totalPlugins": 68,
+    "totalPlugins": 0,
     "totalTranslations": 9955,
-    "totalContributors": 2,
+    "totalContributors": 0,
     "totalStars": 20,
     "languageDistribution": {
       "zh-cn": 9900,
