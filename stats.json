@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T20:14:21.578Z",
+  "lastUpdated": "2026-12-19T19:25:50.892Z",
   "repos": {
     "voxrs/obsidian-translations": {
       "authorName": "voxrs",
@@ -448,23 +448,23 @@
       "topics": [],
       "isArchived": false,
       "isFork": false,
-      "repoSize": 4140,
+      "repoSize": 4195,
       "stars": 1,
       "forks": 1,
       "watchers": 1,
       "openIssuesCount": 0,
       "repoCreatedAt": "2026-05-25T02:40:02Z",
       "repoUpdatedAt": "2026-11-11T00:35:07Z",
-      "lastPushedAt": "2026-12-18T12:47:38Z",
-      "recentCommits30d": 65,
+      "lastPushedAt": "2026-12-19T10:07:44Z",
+      "recentCommits30d": 66,
       "totalContributors": 1,
-      "activityScore": 0.826,
+      "activityScore": 0.831,
       "pluginCount": 54,
       "translationCount": 55,
       "languages": [
         "zh-tw"
       ],
-      "lastManifestUpdate": "2026-12-18T12:47:36.712Z"
+      "lastManifestUpdate": "2026-12-19T10:07:43.017Z"
     },
     "Siyin22/obsidian-i18n-resources": {
       "authorName": "Siyin22",
@@ -623,7 +623,7 @@
       "lastPushedAt": "2026-09-20T13:33:53Z",
       "recentCommits30d": 0,
       "totalContributors": 1,
-      "activityScore": 0.3,
+      "activityScore": 0.25,
       "pluginCount": 36,
       "translationCount": 43,
       "languages": [
@@ -1045,13 +1045,13 @@
       "Chico890921/obsidian-translations",
       "daoziy/obsidian-i18n-daoziz",
       "yyyr-otz/obsidian-translations",
-      "ZergoWL/obsidian-i18n-resources",
       "Fendi168/obsidian-i18n-resources",
       "yunrr/obsidian-translations",
       "yubolun/obsidian-i18n-resources",
       "win2ter/obsidian-translations",
       "voxrs/obsidian-translations",
-      "Anonym0usPlayer/obsidian-i18n-resources"
+      "Anonym0usPlayer/obsidian-i18n-resources",
+      "Ayanami-Shinji/obsidian-i18n-resources"
     ],
     "topAuthors": [
       {
@@ -1064,8 +1064,8 @@
         "languages": [
           "zh-tw"
         ],
-        "activityScore": 0.826,
-        "lastActiveAt": "2026-12-18T12:47:38Z"
+        "activityScore": 0.831,
+        "lastActiveAt": "2026-12-19T10:07:44Z"
       },
       {
         "name": "daoziy",
@@ -1092,19 +1092,6 @@
         ],
         "activityScore": 0.301,
         "lastActiveAt": "2026-10-27T14:01:24Z"
-      },
-      {
-        "name": "ZergoWL",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/95464162?v=4",
-        "htmlUrl": "https://github.com/ZergoWL",
-        "totalPlugins": 36,
-        "totalStars": 0,
-        "repoCount": 1,
-        "languages": [
-          "zh-cn"
-        ],
-        "activityScore": 0.3,
-        "lastActiveAt": "2026-09-20T13:33:53Z"
       },
       {
         "name": "Fendi168",
@@ -1183,6 +1170,19 @@
         ],
         "activityScore": 0.25,
         "lastActiveAt": "2026-05-16T17:07:33Z"
+      },
+      {
+        "name": "Ayanami-Shinji",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78525325?v=4",
+        "htmlUrl": "https://github.com/Ayanami-Shinji",
+        "totalPlugins": 37,
+        "totalStars": 0,
+        "repoCount": 1,
+        "languages": [
+          "zh-cn"
+        ],
+        "activityScore": 0.25,
+        "lastActiveAt": "2026-03-20T13:53:54Z"
       }
     ]
   },
